@@ -9,7 +9,7 @@
 
 ## Схема
 
-![Схема LLD](topology.drawio.png)
+![Схема LLD](topology2.drawio.png)
 
 ## IP-план
 | Устройство | Интерфейс | Назначение | Адрес/сеть | VRF |
